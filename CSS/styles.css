@@ -1,0 +1,151 @@
+body{
+	background-color: #0E6655;
+	padding:0px;
+	margin:0px;
+}
+
+#home_page{
+	background-color:#D4F6CC;
+	top:100px;
+	padding-left:40px;
+	padding-right:24px;
+	padding-top:20px;
+	height:30vh;
+	width:40vw;
+}
+#login_home_page
+{
+	background-color: #81CACF;
+	top:100px;
+	padding-left:30px;
+	padding-right:40px;
+	padding-top:25px;
+	padding-bottom: 27px;
+	height:42vh;
+	width:30vw;
+}
+#loginhome_page
+{
+	background-color: #81CACF;
+	top:100px;
+	padding-left:30px;
+	padding-right:40px;
+	padding-top:25px;
+	padding-bottom: 27px;
+	height:43vh;
+	width:30vw;
+}
+#registration_home_page{
+	background-color:#81CACF;
+	top:60px;
+	padding-left:25px;
+	padding-right:40px;
+	padding-top:20px;
+	padding-bottom: 25px;
+	height:59vh;
+	width:30vw;
+}
+#register_home_page{
+	background-color:#81CACF;
+	top:60px;
+	padding-left:25px;
+	padding-right:40px;
+	padding-top:20px;
+	padding-bottom: 25px;
+	height:53vh;
+	width:30vw;
+}
+#header{
+	background-color:#ADEBAD;
+	height:8vh;
+	width: 101vw;
+	padding-top: 8px;
+	padding-bottom: 3px;
+	padding-left: 50px;
+
+}
+
+#left_sidebar{
+	margin-top: 30px;
+	width: 13vw;
+	height: 42vh;
+	display: inline-block;
+}
+#left_sidebar table tr{
+	background-color: #0096FF;
+	color:white;
+	font-size: 15px;
+}
+#left_sidebar table tr:hover{
+	background-color: #D4F6CC;
+}
+#logout_link{
+	text-decoration: none;
+	color:white;
+}
+#logout_link:hover{
+	background-color:#D4F6CC;
+	color: black;
+
+}
+#right_sidebar{
+	padding:35px;
+	padding-top:40px;
+	height:75vh;
+	width:75vw;
+	display:inline-block;
+	color:white;
+	font-size:15px;
+}
+.link{
+	text-decoration: none;
+	color:white;
+}
+.link:hover{
+	background-color:#D4F6CC;
+	text-decoration: none;
+	color: black;
+}
+#create_project:hover{
+	background-color:#D4F6CC;
+	color: black;
+
+}
+#manage_project:hover{
+	background-color:#D4F6CC;
+	color: black;
+
+}
+#view_project:hover{
+	background-color:#D4F6CC;
+	color: black;
+
+}
+#view_problem:hover{
+background-color:#D4F6CC;
+color:black;
+}
+
+#right_sidebar{
+padding: 35px;
+}
+#problem_share:hover{
+background-color:#D4F6CC;
+color:black;
+}
+#view_reply:hover{
+background-color:#D4F6CC;
+color:black;
+}
+#end_task:hover{
+background-color:#D4F6CC;
+color:black;
+}
+.link{
+	text-decoration: none;
+	color:white;
+}
+#result:hover{
+background-color:#D4F6CC;
+color:black;
+}

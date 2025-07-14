@@ -1,0 +1,58 @@
+<?php
+include('../includes/connection.php');
+if(isset($_POST['adminRegistration']))
+{
+	$query="insert into admins values(null,'$_POST[name]','$_POST[email]','$_POST[password]')";
+	$query_run=mysqli_query($connection,$query);
+	if($query_run){
+		echo"<script type='text/javascript'>
+		alert('Admin registered successfully...');
+		window.location.href='index2.php';
+		</script>
+		";
+	}
+	else{
+		echo"<script type='text/javascript'>
+		alert('Error ..please try again...');
+		window.location.href='register.php';
+		</script>
+		";
+	}
+}
+?>
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="utf-8">
+	<meta name="viewport" content="width=device-width,initial-scale=1">
+	<title>Admin dashboard</title>
+	<!--jQuery file-->
+	<script src="../includes/jquery.js"></script>
+	<!--Bootstrap files-->
+	<link rel="stylesheet" type="text/css" href="../bootstrap/css/bootstrap.min.css">
+	<script src="../bootstrap/js/bootstrap.min.js"></script>
+	<!--External CSS file-->
+	<link rel="stylesheet" type="text/css" href="../CSS/styles.css">
+</head>
+<body>
+  <div class="row">
+  	<div class="col-md-3 m-auto" id="registration_home_page">
+  		<center><h5 style="background-color:#5A8F7B;padding:2px;width:15vw;">Admin Registration</h5></center>
+  		<form action="" method="POST">
+        <div class="form-group">
+          <input type="text"name="name" class="form_control" placeholder="Enter Name" required>
+        </div>
+  			<div class="form-group">
+  				<input type="email" name="email" class="form_control" placeholder="Enter Email" required>
+  			</div>
+  			<div class="form-group">
+  				<input type="password"name="password" class="form_control" placeholder="Enter Password" required>
+  			</div>
+  			<div class="form-group">
+          <input type="submit" name="adminRegistration" value="Register" class="btn btn-warning"></div>
+            		</form><br/><br/>
+  		<a href="../index.php" class="btn btn-danger">Go to Home</a>
+  	</div>
+  </div>
+</body>
+</html>
